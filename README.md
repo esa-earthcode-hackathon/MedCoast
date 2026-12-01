@@ -1,5 +1,15 @@
 # EarthCODE Hackathon Project Template
 
+# Variables and datasets
+
+| Variable                | Resolution                |URL                |Level                |
+|---------------------|---------------------|---------------------|---------------------|
+| Seagrass      | 20 meters | https://esa-earthcode.github.io/ocean_hackathon/datasets/cbc/access/ | |
+| SST      | 1/100° | [https://data.marine.copernicus.eu/viewer/expert?view=dataset&dataset](https://data.marine.copernicus.eu/product/SST_MED_PHY_L4_NRT_010_004/description) | L4 |
+| Chlorophyll      | 1 km | [https://data.marine.copernicus.eu/viewer/expert?view=dataset&dataset](https://data.marine.copernicus.eu/product/OCEANCOLOUR_MED_BGC_L3_MY_009_143/description?utm_source=chatgpt.com) | L3 |
+| Turbidity      | 100 meters | [https://data.marine.copernicus.eu/viewer/expert?view=dataset&dataset](https://data.marine.copernicus.eu/product/OCEANCOLOUR_MED_BGC_HR_L3_NRT_009_205/description) | L3 |
+
+
 Template for starting ESA EarthCODE Hackathon project repositories. 
 
 This repo is an example of how teams can structure their project repositories and format their project README.md file, but feel free to adapt as suits your needs.
@@ -32,9 +42,10 @@ You can start with a simple structure and as you progress you can refine it to c
 
 | Name                | Role                |
 |---------------------|---------------------|
-| Participant 1       |  |
-| Participant 2       |  |
-| Participant 3       |  |
+| Joran De Gang       | Biologist and TEAM LEADER |
+| Mengjie Zhao       |  |
+| Michela Gambale      |  |
+| Antonio Riciniello      |  |
 
 
 
