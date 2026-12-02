@@ -3,5 +3,6 @@ require(terra)
 
 print('test')
 
+print('push help')
 
-lfdzlfezlfez
+print('help red sticky note')
